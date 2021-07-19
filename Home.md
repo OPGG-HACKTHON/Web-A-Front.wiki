@@ -1,1 +1,1 @@
-Welcome to the Web-A-Front wiki!
+노드버전 v12.13.0 (업데이트 필요?)
