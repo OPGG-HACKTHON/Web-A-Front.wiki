@@ -6,13 +6,15 @@ JamPick 서비스 Front-end 스타일 환경 구축 제안서.
 
 ## Styled-Components의 ThemeProvider 사용
 
-ThemeProvider를 사용해서 ```color```, ```font-size```, ```font-weight```, ```padding```, ```margin``` 관리하기
+ThemeProvider를 사용해서 ```palette```, ```font-size```, ```font-weight```, ```padding```, ```margin``` 관리하기
 
-### /src/style/theme.js
-```typescript
+
+#### /src/styles/theme.js
+
+```javascript
 const rem = (size) => `${size / 16}rem`; //반응형 대비를 위해 rem 사용
 
-const colors = {
+const palette = {
     black: '#000000',
     white: '#FFFFFF',
     pointColor: '#836EFF',
@@ -47,7 +49,7 @@ const margins = {
 };
 
 const theme = {
-    colors,
+    palette,
     fontSizes,
     fontWeight,
     paddings,
@@ -55,8 +57,40 @@ const theme = {
 };
 
 export default theme;
-
 ```
+
+<br/>
+
+## app.js에서 ThemeProvider로 감싸고, component에서 사용하기
+
+#### app.js
+```typescript
+//...
+import { ThemeProvider } from 'styled-components';
+import theme from './styles/theme';
+
+function App() {
+    return (
+        <ThemeProvider theme={theme}>
+            //...
+        </ThemeProvider>
+    );
+};
+
+export default App;
+```
+
+#### component.js
+```typescript
+//...
+import styled from 'styled-components';
+
+const CustomCard = styled.div`
+    padding: ${(props) => props.theme.paddings.large};
+`;
+```
+
+<br/>
 
 ## 디자인 시스템 [Storybook](https://storybook.js.org/) 사용하기
 
