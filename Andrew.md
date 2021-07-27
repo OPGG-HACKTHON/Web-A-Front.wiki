@@ -1,0 +1,65 @@
+# 스타일 환경 구축
+
+JamPick 서비스 Front-end 스타일 환경 구축 제안서.
+
+<br/>
+
+## Styled-Components의 ThemeProvider 사용
+
+ThemeProvider를 사용해서 ```color```, ```font-size```, ```font-weight```, ```padding```, ```margin``` 관리하기
+
+### /src/style/theme.js
+```typescript
+const rem = (size) => `${size / 16}rem`; //반응형 대비를 위해 rem 사용
+
+const colors = {
+    black: '#000000',
+    white: '#FFFFFF',
+    pointColor: '#836EFF',
+    //...
+};
+
+const fontSizes = {
+    small: rem(14),
+    medium: rem(16),
+    large: rem(18),
+    //...
+};
+const fontWeight = {
+    regular: 300,
+    medium: 500,
+    bold: 600,
+    //...
+};
+
+const paddings = {
+    small: rem(14),
+    medium: rem(16),
+    large: rem(18),
+    //...
+};
+
+const margins = {
+    small: rem(14),
+    medium: rem(16),
+    large: rem(18),
+    //...
+};
+
+const theme = {
+    colors,
+    fontSizes,
+    fontWeight,
+    paddings,
+    margins,
+};
+
+export default theme;
+
+```
+
+## 디자인 시스템 [Storybook](https://storybook.js.org/) 사용하기
+
+- UI 컴포넌트의 효율적인 재사용을 위해 디자인 시스템 사용 제안드립니다.
+- ```CRA```를 사용해서 우리 팀에게도 익숙할 것 같습니다.
+- 해당 서비스 docs 문서 ([link](https://storybook.js.org/tutorials/design-systems-for-developers/react/ko/introduction/))
