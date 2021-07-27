@@ -6,7 +6,7 @@ JamPick 서비스 Front-end 스타일 환경 구축 제안서.
 
 ## Styled-Components의 ThemeProvider 사용
 
-ThemeProvider를 사용해서 ```palette```, ```font-size```, ```font-weight```, ```padding```, ```margin``` 관리하기
+ThemeProvider를 사용해서 ```palette```, ```font-size```, ```font-weight```, ```padding```, ```margin```를 전역 상태로 관리하기
 
 
 #### /src/styles/theme.js
