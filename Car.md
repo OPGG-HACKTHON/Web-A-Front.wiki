@@ -96,6 +96,10 @@ const Component: React.FC<IComponentProps> ({ children }) => {
 
 인터페이스 네이밍은 앞에 I, enum은 E 붙이기
 
+axios는 모듈화를 통해 커스터마이징, interceptor를 이용하여 토큰 자동 추가 및 갱신
+
+순서
+
 상수
 `const dispatch = useDispatch()` 등 hooks
 함수 정의
