@@ -100,11 +100,11 @@ axios는 모듈화를 통해 커스터마이징, interceptor를 이용하여 토
 
 순서
 
-상수
-`const dispatch = useDispatch()` 등 hooks
-함수 정의
-useEffect
-return 부분
+1. 상수
+2. `const dispatch = useDispatch()` 등 hooks
+3. 함수 정의
+4. useEffect
+5. return 부분
 
 순서 사용
 
