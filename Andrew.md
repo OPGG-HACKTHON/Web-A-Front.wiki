@@ -1,3 +1,23 @@
+# 코드 컨벤션
+
+## pr convention
+
+> **#issue_name** 에 의해 ~~~ 기능 완료
+> 
+> ### Major Fix
+> //... 내용
+>
+> ### Minor Fix
+> //....내용
+
+## code
+- styled-component 위치 : import 바로 밑에 선호.
+- 컴포넌트 내의 선언 순서 : 변수 / 메소드 / 마운트,언마운트
+- import 순서는 따로 정해본 적이 없어서 팀원분들 의견에 따르겠습니다.
+
+
+
+
 # 스타일 환경 구축
 
 JamPick 서비스 Front-end 스타일 환경 구축 제안서.
