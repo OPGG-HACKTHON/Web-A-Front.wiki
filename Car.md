@@ -36,3 +36,45 @@ props로 테마 받아서 처리
 ## 다국어 처리
 
 - [react-intl](https://techoi.github.io/posts/react-intl) (다른 패키지와의 비교 포함)
+
+
+# 컨벤션
+
+## style
+
+component 파일에 정의 및 사용
+
+```jsx
+import styled from "styled-components";
+
+const Component: React.FC = () => {
+...
+}
+
+const ComponentWrapper = styled.div`
+
+`;
+
+export default Component;
+```
+
+공통적으로 사용되는 부분이 있다면,
+
+style/Test.ts
+
+```ts
+export const TestComponent = styled.div``;
+```
+
+외부 컴포넌트에서
+```tsx
+import { TestComponent } from "style/Test";
+
+...
+
+const Test2 = styled(TestComponent)`
+
+`;
+```
+
+로 사용.
