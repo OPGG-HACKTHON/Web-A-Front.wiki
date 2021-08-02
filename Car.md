@@ -78,3 +78,13 @@ const Test2 = styled(TestComponent)`
 ```
 
 로 사용.
+
+## 코드
+
+상수
+`const dispatch = useDispatch()` 등 hooks
+함수 정의
+useEffect
+return 부분
+
+순서 사용
