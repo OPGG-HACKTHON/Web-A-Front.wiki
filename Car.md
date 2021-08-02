@@ -81,6 +81,21 @@ const Test2 = styled(TestComponent)`
 
 ## 코드
 
+해당 컴포넌트에서 props 타입을 인터페이스로 정의, 중복되는 경우 types/ 폴더에 생성 후 export
+
+```tsx
+import React from "react";
+
+interface IComponentProps {
+  children: React.ReactNode;
+};
+
+const Component: React.FC<IComponentProps> ({ children }) => {
+...
+```
+
+인터페이스 네이밍은 앞에 I, enum은 E 붙이기
+
 상수
 `const dispatch = useDispatch()` 등 hooks
 함수 정의
