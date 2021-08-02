@@ -88,3 +88,12 @@ useEffect
 return 부분
 
 순서 사용
+
+## config
+
+jsconfig || tsconfig 에서 기본 경로를 src 로 설정
+
+import 할 때 "hooks/Test"; 로 import 되도록 설정.
+
+상위 경로 2개 초과 시 ? ("../../" 를 초과) "components/Test" 로 import
+
